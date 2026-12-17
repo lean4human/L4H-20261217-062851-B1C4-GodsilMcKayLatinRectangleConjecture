@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-062851-B1C4-GodsilMcKayLatinRectangleConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a8439c9aef34a2f18c246a230083bf4b54a682d0c5bb19aef938b06e6d0f5259",
+      "source": {
+        "revision": "08cbdabb61d09e8ec4b291f4540c38949d47e87f",
+        "path": "README.md",
+        "sha256": "04980aeaf561a97ae6d5e17a17a21957a3af335bc73fb073888411070be5cb9c",
+        "authors": [
+          "C. D. Godsil",
+          "Brendan D. McKay"
+        ],
+        "locator": "Printed p. 20, equation (3) and the conjecture in the paragraph immediately after Theorem 1.1.",
+        "prior_credit": "Godsil and McKay proposed this extension and proved equation (3) for the little-o range with exponent six sevenths in Theorem 1.1. Eric Li proved the same relative asymptotic for every sublinear height sequence in Corollary 1.2 of arXiv:2608.01671v1. The fixed positive power saving in the conjecture implies sublinearity, so Li’s result covers the full conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $n\\ge 1$ and $k\\ge 0$, let $L(k,n)$ count the labelled $k\\times n$ matrices on the alphabet $\\{1,\\ldots,n\\}$ with no repeated symbol in any row or column. Row, column and symbol labels are fixed. In particular, $L(0,n)=1$.\n\nWrite $[n;k]=\\prod_{j=0}^{k-1}(n-j)$ for the falling factorial, with $[n;0]=1$.\n\nGodsil and McKay conjectured that for every fixed real $\\delta>0$ and every sequence $k\\colon\\mathbb{N}\\to\\mathbb{N}$ with $k(n)=O(n^{1-\\delta})$, the following asymptotic holds.\n\n$$\nL(k(n),n)\\sim (n!)^{k(n)}\n\\left(\\frac{[n;k(n)]}{n^{k(n)}}\\right)^{n}\n\\left(1-\\frac{k(n)}{n}\\right)^{-n/2}\n\\exp\\left(-\\frac{k(n)}{2}\\right)\n\\qquad (n\\to\\infty).\n$$",
+          "title": "Godsil and McKay’s conjecture on counting Latin rectangles",
+          "value": "Formalizing the conjecture fixes the labelled count, the growth condition on the number of rows and the vanishing relative error for the exact expression."
+        },
+        "zh": {
+          "statement": "对 $n\\ge 1$ 和 $k\\ge 0$，记 $L(k,n)$ 为以 $\\{1,\\ldots,n\\}$ 为符号集、每行和每列均无重复符号的有标号 $k\\times n$ 矩阵数。行、列和符号的标号均固定。特别地，$L(0,n)=1$。\n\n记下降阶乘为 $[n;k]=\\prod_{j=0}^{k-1}(n-j)$，其中 $[n;0]=1$。\n\nGodsil 与 McKay 猜想，对每个固定的实数 $\\delta>0$ 及每个满足 $k(n)=O(n^{1-\\delta})$ 的序列 $k\\colon\\mathbb{N}\\to\\mathbb{N}$，都有\n\n$$\nL(k(n),n)\\sim (n!)^{k(n)}\n\\left(\\frac{[n;k(n)]}{n^{k(n)}}\\right)^{n}\n\\left(1-\\frac{k(n)}{n}\\right)^{-n/2}\n\\exp\\left(-\\frac{k(n)}{2}\\right)\n\\qquad (n\\to\\infty).\n$$",
+          "title": "Godsil 与 McKay 的拉丁矩形渐近计数猜想",
+          "value": "将猜想形式化，可以明确有标号矩阵的计数方式、行数的增长条件，以及原公式的相对误差趋于零这一结论。"
+        }
+      }
+    }
+  }
 }
